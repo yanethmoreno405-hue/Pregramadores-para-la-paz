@@ -1,0 +1,9 @@
+pregunta 7
+R//- Repositorio: Espacio que guarda todos los archivos del proyecto y su historial de
+ cambios, funcionando como el registro central del trabajo realizado.
+
+- Commit: Registro o punto de control que guarda los cambios realizados,
+ con una descripción de lo modificado en un momento determinado.
+
+- Push: Acción que envía los cambios guardados localmente al repositorio remoto,
+ para compartirlos o actualizar la versión en servidores externos.

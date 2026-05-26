@@ -1,0 +1,8 @@
+pregunta 9
+R//- Importancia de la terminal: Permite navegar y organizar archivos de forma rápida y
+ eficiente, ideal para desarrolladores al trabajar con proyectos, 
+automatizar tareas y gestionar estructuras de archivos sin depender de interfaces gráficas.
+
+- Registrar cambios con Git: Es fundamental para mantener un historial de versiones,
+ revertir modificaciones, trabajar en equipo sin conflictos, seguir la evolución del proyecto y
+ tener un control total sobre los cambios realizados.
